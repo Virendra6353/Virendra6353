@@ -17,21 +17,6 @@
 
 ### Up close
 
-<p align="center">
-  <a href="https://github.com/Virendra6353/Mart">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Virendra6353&repo=Mart&bg_color=252118&title_color=ffffff&text_color=b8b8b8&icon_color=d4a373&border_color=3a3326&border_radius=12" alt="Mart" />
-  </a>
-  <a href="https://github.com/Virendra6353/Library-Management">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Virendra6353&repo=Library-Management&bg_color=201e2b&title_color=ffffff&text_color=b8b8b8&icon_color=9c8df5&border_color=322f42&border_radius=12" alt="Library-Management" />
-  </a>
-  <br />
-  <a href="https://github.com/Virendra6353/Marquee-Dev">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Virendra6353&repo=Marquee-Dev&bg_color=271b1c&title_color=ffffff&text_color=b8b8b8&icon_color=e06c53&border_color=3d2a2c&border_radius=12" alt="Marquee-Dev" />
-  </a>
-  <a href="https://github.com/Virendra6353/DAA-Assignment">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Virendra6353&repo=DAA-Assignment&bg_color=252118&title_color=ffffff&text_color=b8b8b8&icon_color=d4a373&border_color=3a3326&border_radius=12" alt="DAA-Assignment" />
-  </a>
-</p>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=virendra6353&mode=light&v=2026-11-11" />
